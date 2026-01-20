@@ -1,37 +1,9 @@
-//Dog Program --- Class Activity 1
-// Data Structures COMS-2213-001
-// By: Joy Saggs
-
 /*
-Instructions: Dog Class Program
-1. Class Definition
-
- Private data members declared: name, age, breed
-
- Correct data types used (string, int, string)
-
- Data members are private (not public)
-
-2. Member Functions
-
- Setter functions (setName, setAge, setBreed) implemented
-
- Getter functions (getName, getAge, getBreed) implemented
-
- bark() function outputs "Woof! Woof!"
-
-
-3. Main Function Usage
-
- Creates a Dog object
-
- Displays the dog’s name, age, and breed using getter functions
-
- Modifies at least one attribute using a setter
-
- Calls the bark() function
-
-
+*           Dog Program --- Class Activity 1 --- COMS-2213
+* Creates a Dog class that makes dogs with name, age, and breed variables.
+* 
+* By: Joy Skaggs  
+* 
 */
 
 #include <iostream>
@@ -40,11 +12,67 @@ Instructions: Dog Class Program
 using namespace std;
 
 
+class Dog {
+
+private: // data members
+	string name;
+	int age;
+	string breed;
+
+public:
+
+	//Setter functions
+
+	void setName(string n) {
+		name = n;
+	}
+
+	void setAge(int a) {
+		age = a;
+	}
+
+	void setBreed(string b) {
+		breed = b;
+	}
+
+	//Getter Functions
+	string getName() {
+		return name;
+	}
+
+	int getAge() {
+		return age;
+	}
+
+	string getBreed() {
+		return breed;
+	}
+
+	//Other Functions
+
+	string bark() {
+		return "Woof! Woof!";
+	}
+
+};
+
+
 int main() {
 
-	
-	cout << "test";
+	Dog dog; //create the dog
 
+	//set name, age, and breed
+	dog.setName("Ralph"); 
+	dog.setAge(7);
+	dog.setBreed("Huskey");
+
+	//output name, age, and breed
+	cout << "My dog is named " << dog.getName() << endl;
+	cout << "My dog is " << dog.getAge() << " years old" << endl;
+	cout << "My dog is of the " << dog.getBreed() << " breed" << endl;
+
+	//make the dog bark
+	cout << "Listen to " << dog.getName() << " bark!" << endl << dog.bark() << endl;
 
 	return 0;
 
