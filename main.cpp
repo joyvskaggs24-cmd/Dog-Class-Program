@@ -74,6 +74,10 @@ int main() {
 	//make the dog bark
 	cout << "Listen to " << dog.getName() << " bark!" << endl << dog.bark() << endl;
 
+	//A year in time passes, so dog gets older by one year
+	dog.setAge(8);
+	cout << "After one year..." << endl << dog.getName() << " is now " << dog.getAge() << " years old!";
+
 	return 0;
 
 }
